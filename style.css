@@ -1,0 +1,62 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#202124;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:350px;
+    background:#2d2d2d;
+    padding:20px;
+    border-radius:10px;
+}
+
+.summary{
+    display:flex;
+    justify-content:space-between;
+    margin:20px 0;
+}
+
+.income{
+    color:lime;
+}
+
+.expense{
+    color:red;
+}
+
+input,select,button{
+    width:100%;
+    margin:8px 0;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    background:#00b894;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#019875;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    background:#444;
+    margin:5px 0;
+    padding:10px;
+    border-radius:5px;
+}

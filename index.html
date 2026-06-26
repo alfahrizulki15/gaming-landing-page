@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💰 Expense Tracker</h1>
+
+    <h2>Saldo</h2>
+    <h1 id="balance">Rp0</h1>
+
+    <div class="summary">
+        <div class="income">
+            <h3>Pemasukan</h3>
+            <p id="income">Rp0</p>
+        </div>
+
+        <div class="expense">
+            <h3>Pengeluaran</h3>
+            <p id="expense">Rp0</p>
+        </div>
+    </div>
+
+    <h3>Riwayat</h3>
+    <ul id="list"></ul>
+
+    <h3>Tambah Transaksi</h3>
+
+    <input type="text" id="text" placeholder="Nama Transaksi">
+
+    <input type="number" id="amount" placeholder="Jumlah">
+
+    <select id="type">
+        <option value="income">Pemasukan</option>
+        <option value="expense">Pengeluaran</option>
+    </select>
+
+    <button onclick="addTransaction()">Tambah</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
